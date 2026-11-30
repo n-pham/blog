@@ -18,6 +18,7 @@ tags = []
 * Near realtime test.
 * Stakeholders do not use data systems, they use data contracts (shape, grain, semantics, freshness).
 * Data-first ≠ infrastructure-first
+* Issues solved by Semantics/Ontology can be fixed cheaply upstream.
 * Mr. Enterprise: Cost-Cutting Strategy
 
   Horizontal cutting is better than vertical cutting.
