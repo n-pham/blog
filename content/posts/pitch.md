@@ -20,6 +20,30 @@ tags = []
 * Data-first ≠ infrastructure-first
 * Issues solved by Semantics/Ontology can be fixed cheaply upstream.
 * STRUCT > VARIANT > JSON > STRING
+* 
+```
+counted_and_ranked as (
+    select
+        *,
+        count(*) over (partition by order_id) as _fanout_count,
+        row_number() over (
+            partition by order_id 
+            order by updated_at desc
+        ) as _row_num
+    from complex_delta_and_history_logic
+)
+
+select
+    * except (_row_num)
+from counted_and_ranked
+where _row_num = 1
+- dbt_utils.expression_is_true:
+          expression: "_fanout_count = 1"
+          config:
+            where: "updated_date >= current_date() - 2"
+            store_failures: true
+```
+
 * Mr. Enterprise: Cost-Cutting Strategy
 
   Horizontal cutting is better than vertical cutting.
