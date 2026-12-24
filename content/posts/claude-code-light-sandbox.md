@@ -3,7 +3,7 @@ title = 'Claude Code Light Sandbox'
 featured_image = 'images/claude-code-light-sandbox.png'
 date = 2026-10-30T10:00:00+07:00
 draft = false
-tags = ['ai', ]
+tags = ['ai', 'sandbox']
 +++
 
 # Claude Code Light Sandbox
