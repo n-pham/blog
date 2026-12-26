@@ -2,7 +2,7 @@
 title = 'Rust Packages Free Us From Python Dependency Babysitting'
 date = 2026-10-08T10:00:00+07:00
 draft = false
-tags = ['rust', 'python']
+tags = ['rust', 'python', 'security', ]
 +++
 # Rust Packages Free Us From Python Dependency Babysitting
 

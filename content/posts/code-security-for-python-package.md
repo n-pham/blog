@@ -2,7 +2,7 @@
 title = 'Code Security Python Package'
 date = 2026-01-23T17:52:39+07:00
 draft = false
-tags = ['python', ]
+tags = ['python', 'security', ]
 +++
 # Code Security for Python Package
 

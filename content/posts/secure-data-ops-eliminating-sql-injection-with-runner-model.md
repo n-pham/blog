@@ -2,7 +2,7 @@
 title = 'Secure Data Ops: Eliminating SQL Injection with Runner Model'
 date = 2026-11-06T10:00:00+07:00
 draft = false
-tags = []
+tags = ['security', ]
 +++
 # Secure Data Ops: Eliminating SQL Injection with Runner Model
 
