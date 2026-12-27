@@ -86,3 +86,13 @@ It feels questionable for data engineers to let AI write SQL.
 2016: 100 humans competed to invert a binary tree. The fastest one got hired to write CRUD.<br/>
 2026: 100 models compete to pass SWE-bench Pro in the fewest tokens. The weekly winner writes CRUD—reviewed by the human from 2016.
 
+---
+
+
+Bad Dev before AI:
+* Code works -> commit
+* Code fails -> fix it -> ... Good Dev
+
+Good Dev with AI:
+* AI writes, AI reviews -> commit
+* Code fails -> AI fixes it -> ... Bad Dev
